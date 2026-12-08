@@ -1,0 +1,20 @@
+{
+  "name": "aldertech_asg",
+  "package": "aldertech-asg",
+  "version": "1.0.0",
+  "title": "مكتبة aldertech_asg — مكتبة asg للغة APL للغة APL",
+  "description": "مكتبة asg للغة APL. كلمات عربية للغة APL تلف حزمة asg.",
+  "entry": "aldertech_asg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aldertech-asg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aldertech_asg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aldertech_asg"
+}
